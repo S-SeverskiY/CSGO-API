@@ -163487,6 +163487,30 @@
   }
  },
  {
+  "id": "crate-5425",
+  "name": "Singapore 2026 Sticker Capsule",
+  "description": null,
+  "def_index": "5425",
+  "type": "Sticker Capsule",
+  "first_sale_date": null,
+  "rarity": {
+   "id": "rarity_common",
+   "name": "Base Grade",
+   "color": "#b0c3d9"
+  },
+  "contains": [],
+  "contains_rare": [],
+  "market_hash_name": "Singapore 2026 Sticker Capsule",
+  "rental": false,
+  "image": "https://cdn.steamstatic.com/apps/730/icons/econ/tournaments/major_credits.0440b2be158a746c21af3d9b8893a2c1a4c1eb60.png",
+  "model_player": null,
+  "loot_list": null,
+  "original": {
+   "item_name": "#CSGO_crate_sticker_pack_singapore2026_all",
+   "image_inventory": "econ/tournaments/major_credits"
+  }
+ },
+ {
   "id": "crate-7003",
   "name": "Gallery Case",
   "description": null,
