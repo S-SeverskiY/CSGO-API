@@ -63,7 +63,7 @@ export const loadItemsGame = async () => {
 
     await axios
         .get(
-            "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/refs/heads/main/static/default_generated.json"
+            "https://raw.githubusercontent.com/ByMykel/counter-strike-image-tracker/refs/heads/main/public/api/default_generated.json"
         )
         .then(data => {
             state.itemsGame.alternate_icons2.weapon_icons = data.data
